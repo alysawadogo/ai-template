@@ -1,0 +1,36 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        show_sql: false
+        format_sql: false
+  
+  datasource:
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 10
+
+server:
+  error:
+    include-stacktrace: never
+  compression:
+    enabled: true
+
+logging:
+  level:
+    root: WARN
+    com.template: INFO
+    org.springframework.web: WARN
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+app:
+  debug: false
